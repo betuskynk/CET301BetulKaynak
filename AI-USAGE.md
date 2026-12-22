@@ -1,0 +1,2 @@
+Projenin fikrini ve genel tasarımını kendim oluşturdum ve kullanılacak fotoğrafları kendim seçtim. Kodları aşama aşama projeye ekleyerek her aşamada uygulamayı çalıştırıp test ettim ve tamamladığım adımları ayrı ayrı commit'ledim. Listeleme, arama, detay görüntüleme ve yeni yazı ekleme özelliklerini Windows ortamında test ettim. Projenin planlama sürecinde, bazı tasarım kodlarının hazırlanmasında ve README dosyasının oluşturulmasında Claude'dan destek aldım. Bunların dışındaki geliştirme, uygulama ve test süreçlerini kendim gerçekleştirdim.
+
