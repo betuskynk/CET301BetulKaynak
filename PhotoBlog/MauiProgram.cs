@@ -27,6 +27,10 @@ public static class MauiProgram
 
         builder.Services.AddSingleton<GalleryViewModel>();
         builder.Services.AddSingleton<MainPage>();
+        builder.Services.AddSingleton<NewPostViewModel>();
+        builder.Services.AddSingleton<NewPostPage>();
+        builder.Services.AddSingleton<NewPostViewModel>();
+        builder.Services.AddSingleton<NewPostPage>();
 
         return builder.Build();
     }
