@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    x:Class="PhotoBlog.AboutPage"
+    Title="Hakkında"
+    BackgroundColor="{StaticResource PageBackground}">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="14" MaximumWidthRequest="700">
+            <Image Source="foto1.jpg" Aspect="AspectFill" HeightRequest="260" />
+            <Label Text="Kadraj" Style="{StaticResource PostTitle}" />
+            <Label Text="Kadraj, fotoğraflara bakarak ışık, renk ve kompozisyon hakkında öğrendiklerimi not aldığım küçük bir fotoğraf blogu."
+                   Style="{StaticResource PostText}" />
+            <Label Text="Fotoğraflar Unsplash sitesinden alınmıştır: Andrea Cau, Josh Hild, Leandro Rossi, Ryunosuke Kikuno, v2osk."
+                   Style="{StaticResource PostInfo}" />
+            <Label Text="Betül Kaynak · CET 301 · 2026" Style="{StaticResource PostInfo}" />
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

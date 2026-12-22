@@ -17,5 +17,7 @@
                       ContentTemplate="{DataTemplate local:MainPage}" />
         <ShellContent Title="Yeni Yazı"
                       ContentTemplate="{DataTemplate local:NewPostPage}" />
+        <ShellContent Title="Hakkında"
+                      ContentTemplate="{DataTemplate local:AboutPage}" />
     </TabBar>
 </Shell>
